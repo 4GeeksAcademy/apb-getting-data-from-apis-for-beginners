@@ -1,0 +1,35 @@
+{
+  "00-welcome": {
+    "us": "00-welcome"
+  },
+  "01-first-get": {
+    "us": "01-first-get"
+  },
+  "02-basic-dot-notation": {
+    "us": "02-basic-dot-notation"
+  },
+  "03-basic-bracket-notation": {
+    "us": "03-basic-bracket-notation"
+  },
+  "04-arrays": {
+    "us": "04-arrays"
+  },
+  "05-array-of-objects": {
+    "us": "05-array-of-objects"
+  },
+  "06-mixed-json-paths": {
+    "us": "06-mixed-json-paths"
+  },
+  "07-get-by-id": {
+    "us": "07-get-by-id"
+  },
+  "08-list-count": {
+    "us": "08-list-count"
+  },
+  "09-first-item-title": {
+    "us": "09-first-item-title"
+  },
+  "10-item-status": {
+    "us": "10-item-status"
+  }
+}

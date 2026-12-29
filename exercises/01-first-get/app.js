@@ -1,7 +1,10 @@
 async function solve(baseUrl) {
-  // Your code here
-  return null;
+  const response = await fetch(`${baseUrl}/overview`);
+  const data = await response.json();
+
+  console.log(data);
+
+  return data.message;
 }
 
-// Do not change anything below this line
 module.exports = solve;
